@@ -10,7 +10,7 @@
       "expected_curseforge": 1,
       "modrinth": {
         "sofron16": {
-          "downloads": 777,
+          "downloads": 778,
           "followers": 19
         }
       }
@@ -56,18 +56,18 @@
     "sofronocd": {
       "curseforge": {
         "269923": {
-          "downloads": 738493,
+          "downloads": 738556,
           "favorites": 81
         }
       },
       "expected_curseforge": 1,
       "modrinth": {
         "sofronocd": {
-          "downloads": 1433,
+          "downloads": 1438,
           "followers": 8
         }
       }
     }
   },
-  "updated_at": "2026-11-29T16:26:24Z"
+  "updated_at": "2026-11-29T22:49:59Z"
 }
