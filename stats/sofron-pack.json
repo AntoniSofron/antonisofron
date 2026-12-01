@@ -18,7 +18,7 @@
     "sofrongen": {
       "curseforge": {
         "1712000": {
-          "downloads": 67,
+          "downloads": 68,
           "favorites": 0
         },
         "sofrongen-mod": {
@@ -56,18 +56,18 @@
     "sofronocd": {
       "curseforge": {
         "269923": {
-          "downloads": 738624,
+          "downloads": 738685,
           "favorites": 81
         }
       },
       "expected_curseforge": 1,
       "modrinth": {
         "sofronocd": {
-          "downloads": 1445,
+          "downloads": 1451,
           "followers": 8
         }
       }
     }
   },
-  "updated_at": "2026-11-30T14:38:13Z"
+  "updated_at": "2026-12-01T05:07:30Z"
 }
