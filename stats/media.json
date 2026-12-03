@@ -3,25 +3,25 @@
   "profiles": {
     "antoni_x": {
       "approximate": false,
-      "checked_at": "2026-12-01T23:50:38Z",
+      "checked_at": "2026-12-03T20:08:25Z",
       "source": "FxEmbed · X",
       "value": 9
     },
     "antoni_youtube": {
       "approximate": false,
-      "checked_at": "2026-12-02T18:55:05Z",
+      "checked_at": "2026-12-03T20:08:25Z",
       "source": "YouTube · publiczny nagłówek",
       "value": 362
     },
     "sclavorum": {
       "approximate": true,
-      "checked_at": "2026-12-02T18:55:03Z",
+      "checked_at": "2026-12-03T20:08:22Z",
       "source": "Discord",
-      "value": 488
+      "value": 487
     },
     "sofron_discord": {
       "approximate": true,
-      "checked_at": "2026-12-02T18:55:06Z",
+      "checked_at": "2026-12-03T20:08:25Z",
       "source": "Discord",
       "value": 761
     },
@@ -34,15 +34,15 @@
     },
     "sofroniki_tiktok": {
       "approximate": false,
-      "checked_at": "2026-12-02T18:55:04Z",
+      "checked_at": "2026-12-03T20:08:24Z",
       "source": "TikTok",
       "value": 3081
     },
     "sofroniki_youtube": {
       "approximate": false,
-      "checked_at": "2026-12-02T18:55:04Z",
+      "checked_at": "2026-12-03T20:08:24Z",
       "source": "YouTube · publiczny nagłówek",
-      "value": 504
+      "value": 505
     }
   },
   "public_attempts": {
@@ -51,5 +51,5 @@
     "sofroniki_instagram": "2026-11-02T10:32:57Z",
     "sofroniki_youtube": "2026-11-02T10:28:43Z"
   },
-  "updated_at": "2026-12-02T18:55:06Z"
+  "updated_at": "2026-12-03T20:08:25Z"
 }
