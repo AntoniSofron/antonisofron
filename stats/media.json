@@ -9,19 +9,19 @@
     },
     "antoni_youtube": {
       "approximate": false,
-      "checked_at": "2026-12-19T22:25:16Z",
+      "checked_at": "2026-12-20T06:39:53Z",
       "source": "YouTube · publiczny nagłówek",
       "value": 362
     },
     "sclavorum": {
       "approximate": true,
-      "checked_at": "2026-12-19T22:25:14Z",
+      "checked_at": "2026-12-20T06:39:52Z",
       "source": "Discord",
       "value": 483
     },
     "sofron_discord": {
       "approximate": true,
-      "checked_at": "2026-12-19T22:25:19Z",
+      "checked_at": "2026-12-20T06:39:56Z",
       "source": "Discord",
       "value": 757
     },
@@ -34,22 +34,22 @@
     },
     "sofroniki_tiktok": {
       "approximate": false,
-      "checked_at": "2026-12-19T22:25:15Z",
+      "checked_at": "2026-12-20T06:39:53Z",
       "source": "TikTok",
       "value": 3081
     },
     "sofroniki_youtube": {
       "approximate": false,
-      "checked_at": "2026-12-19T22:25:16Z",
+      "checked_at": "2026-12-20T06:39:53Z",
       "source": "YouTube · publiczny nagłówek",
       "value": 504
     }
   },
   "public_attempts": {
-    "antoni_x": "2026-12-19T22:25:18Z",
+    "antoni_x": "2026-12-20T06:39:54Z",
     "antoni_youtube": "2026-11-02T10:28:43Z",
     "sofroniki_instagram": "2026-11-02T10:32:57Z",
     "sofroniki_youtube": "2026-11-02T10:28:43Z"
   },
-  "updated_at": "2026-12-20T01:19:10Z"
+  "updated_at": "2026-12-20T06:39:56Z"
 }
