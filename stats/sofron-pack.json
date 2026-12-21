@@ -3,14 +3,14 @@
     "sofron16": {
       "curseforge": {
         "1563902": {
-          "downloads": 735,
+          "downloads": 736,
           "favorites": 1
         }
       },
       "expected_curseforge": 1,
       "modrinth": {
         "sofron16": {
-          "downloads": 857,
+          "downloads": 859,
           "followers": 19
         }
       }
@@ -18,7 +18,7 @@
     "sofrongen": {
       "curseforge": {
         "1712000": {
-          "downloads": 74,
+          "downloads": 78,
           "favorites": 0
         },
         "sofrongen-mod": {
@@ -56,18 +56,18 @@
     "sofronocd": {
       "curseforge": {
         "269923": {
-          "downloads": 740180,
+          "downloads": 740209,
           "favorites": 81
         }
       },
       "expected_curseforge": 1,
       "modrinth": {
         "sofronocd": {
-          "downloads": 1665,
+          "downloads": 1668,
           "followers": 9
         }
       }
     }
   },
-  "updated_at": "2026-12-21T13:17:23Z"
+  "updated_at": "2026-12-21T21:44:33Z"
 }
