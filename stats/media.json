@@ -3,7 +3,7 @@
   "profiles": {
     "antoni_x": {
       "approximate": false,
-      "checked_at": "2026-12-21T13:17:26Z",
+      "checked_at": "2026-12-22T22:22:59Z",
       "source": "FxEmbed · X",
       "value": 10
     },
@@ -15,15 +15,15 @@
     },
     "sclavorum": {
       "approximate": true,
-      "checked_at": "2026-12-22T17:29:47Z",
+      "checked_at": "2026-12-22T22:22:57Z",
       "source": "Discord",
-      "value": 484
+      "value": 483
     },
     "sofron_discord": {
       "approximate": true,
-      "checked_at": "2026-12-22T17:29:52Z",
+      "checked_at": "2026-12-22T22:23:00Z",
       "source": "Discord",
-      "value": 757
+      "value": 756
     },
     "sofroniki_instagram": {
       "approximate": false,
@@ -51,5 +51,5 @@
     "sofroniki_instagram": "2026-11-02T10:32:57Z",
     "sofroniki_youtube": "2026-11-02T10:28:43Z"
   },
-  "updated_at": "2026-12-22T17:29:52Z"
+  "updated_at": "2026-12-22T22:23:00Z"
 }
