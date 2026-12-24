@@ -15,9 +15,9 @@
     },
     "sclavorum": {
       "approximate": true,
-      "checked_at": "2026-12-24T15:56:26Z",
+      "checked_at": "2026-12-24T21:14:17Z",
       "source": "Discord",
-      "value": 482
+      "value": 481
     },
     "sofron_discord": {
       "approximate": true,
@@ -51,5 +51,5 @@
     "sofroniki_instagram": "2026-11-02T10:32:57Z",
     "sofroniki_youtube": "2026-11-02T10:28:43Z"
   },
-  "updated_at": "2026-12-24T15:56:31Z"
+  "updated_at": "2026-12-24T21:14:19Z"
 }
