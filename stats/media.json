@@ -21,9 +21,9 @@
     },
     "sofron_discord": {
       "approximate": true,
-      "checked_at": "2026-12-30T16:34:46Z",
+      "checked_at": "2026-12-30T22:29:44Z",
       "source": "Discord",
-      "value": 755
+      "value": 754
     },
     "sofroniki_instagram": {
       "approximate": false,
@@ -51,5 +51,5 @@
     "sofroniki_instagram": "2026-11-02T10:32:57Z",
     "sofroniki_youtube": "2026-11-02T10:28:43Z"
   },
-  "updated_at": "2026-12-30T16:34:46Z"
+  "updated_at": "2026-12-30T22:29:44Z"
 }
